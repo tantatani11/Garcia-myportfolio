@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio website for a 3rd-year BSIT student showcasing skills, projects, hobbies, and contact information."
+    />
+    <title>BSIT Portfolio | Student Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader__spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="#home" class="brand">Portfolio</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+          <ul class="nav-list" id="navList"></ul>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="theme-toggle__icon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero__content reveal">
+            <p class="eyebrow">3rd Year BSIT Student</p>
+            <h1>Hi, I'm <span>Tristan Dreco Garcia</span></h1>
+            <p class="hero__tagline">Creative Front-End Developer &amp; Problem Solver</p>
+            <p class="hero__description">
+              I design and build responsive, user-focused web experiences using modern HTML,
+              CSS, and JavaScript.
+            </p>
+            <div class="cta-group">
+              <a href="#projects" class="btn btn--primary">View Projects</a>
+              <a href="#contact" class="btn btn--secondary">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="profile-card">
+              <img
+                src="images/profile.png"
+                alt="Professional placeholder profile illustration"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">About Me</p>
+            <h2>Building thoughtful digital experiences</h2>
+          </div>
+          <div class="about-grid">
+            <article class="card reveal">
+              <h3>Biography</h3>
+              <p>
+                I am an ambitious BSIT student with a passion for front-end development,
+                user experience, and clean, maintainable code.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>Educational Background</h3>
+              <p>
+                Currently pursuing a Bachelor of Science in Information Technology, with a strong
+                focus on web technologies, software design, and digital innovation.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>Career Objective</h3>
+              <p>
+                To grow as a web developer by creating responsive interfaces, improving UX, and
+                delivering high-quality digital products.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>Personal Interests</h3>
+              <p>
+                Web design, UI prototyping, photography, productivity apps, and continuous learning.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Skills</p>
+            <h2>Technical strengths</h2>
+          </div>
+          <div class="skills-grid" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected work and experiments</h2>
+          </div>
+          <div class="projects-grid" id="projects-container"></div>
+        </div>
+      </section>
+
+      <section class="section" id="hobbies">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Hobbies</p>
+            <h2>Creative and personal interests</h2>
+          </div>
+          <div class="hobbies-grid" id="hobbiesGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <div class="section-heading section-heading--left">
+              <p class="eyebrow">Contact Me</p>
+              <h2>Let’s build something meaningful</h2>
+            </div>
+            <div class="contact-info" id="contactInfo"></div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer__title">© 2026 Tristan Dreco Garcia</p>
+          <p class="footer__text">Designing responsive and user-friendly web experiences.</p>
+        </div>
+        <div>
+          <ul class="footer-links" id="footerLinks"></ul>
+        </div>
+        <div>
+          <ul class="social-links" id="socialLinks"></ul>
+        </div>
+      </div>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
